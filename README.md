@@ -26,58 +26,6 @@ IoT
 AI / Machine Learning
 SQL
 ```
-
----
-
-## 🛠️ Skills & Technologies
-### 👨‍💻 Programming
-`C` `C++` `Python` `JavaScript`
-
-### 🌐 Web Development
-`HTML` `CSS` `JavaScript`
-
-### 🗄️ Database
-`MySQL`
-
-### 🔐 Cyber Security
-`Networking` `Cyber Security Fundamentals` `Linux`
-
-### 🌐 IoT
-
-`Arduino` `Sensors` `Embedded Systems`
-
-### 🧰 Tools
-`Git` `GitHub` `VS Code`
-
----
-## 🚀 Projects
-
-### 💻 Programming Projects
-
-* C Programming Practice
-* C++ Programming Practice
-* Python Beginner Projects
-
-### 🌐 Web Development
-
-* Personal Portfolio Website
-* JavaScript Mini Projects
-
-### 🔐 Cyber Security
-
-* Cyber Security Learning Projects
-* Networking Practice
-
-### 🌐 IoT
-
-* IoT-based Smart Projects
-* Sensor-based Projects
-
-### 🤖 AI
-
-* AI Study Assistant
-* AI & Python Projects
-
 ### ⚡ Fun Fact
 
 > **"Learn. Build. Break. Fix. Repeat. 🚀"**
